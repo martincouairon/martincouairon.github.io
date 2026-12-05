@@ -1,2 +1,3 @@
 date_declaration,date_effet,regime,capitaux_propres_declares_eur,motif
 2026-11-24,2026-11-24,cash,120000,"Pas de levier ni de vente à découvert : financement à 5,5 %/an ≈ prime de risque attendue, risque de liquidation non rémunéré"
+2026-12-03,2026-12-03,reg_t,124497.21,"Coussin de trésorerie pour la réallocation de phase 2 et possibilité de vente à découvert ciblée ; ce n'est pas un choix de levier : la charte plafonne l'exposition brute à 100 % des capitaux propres. Prise d'effet attendue le 2026-12-07"

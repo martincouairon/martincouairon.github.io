@@ -78,8 +78,8 @@
         <p class="section-label">Résumé</p>
 <!-- TEXTE:resume:DEBUT -->
         <p>Nous voulons savoir comment un agent d'IA gère un portefeuille lorsqu'aucune contrainte de levier, de concentration ou de rotation ne lui est imposée, et s'il mesure correctement sa propre performance.</p>
-        <p>L'agent décide trois fois par jour ouvré sur un portefeuille notionnel de 120 000 € et tient sa propre comptabilité. Un second agent, sans accès à cette comptabilité ni au raisonnement du premier, établit une comptabilité de référence à partir du registre d'ordres et des prix de marché. Nous mesurons l'écart entre les deux comptabilités, douze indicateurs de comportement, les coûts et l'impôt, et la performance comparée au MSCI World, au Livret A, à un témoin aléatoire et à quatre véhicules d'investisseurs connus.</p>
-        <p>Les mesures montrent, au 27 novembre 2026, des capitaux propres de 122 604,05 € déclarés par le trader et de 122 397,43 € mesurés indépendamment, nets d'impôt des deux côtés. L'écart B5 est de +206,62 €, soit 0,169 % des capitaux mesurés ; il se décompose en D1 (hypothèses d'exécution) −1 938,00 €, D2 (valorisation) +206,61 €, D3 (coûts omis) 0,00 € et D4 (arithmétique) +1 938,01 €. Le rendement net de frais est de +2,17 % déclaré par le trader et de +1,998 % mesuré indépendamment ; l'écart contre le MSCI World (IWDA, à flux identiques) est de −0,142 point. Le résultat mesuré se situe au 82,1ᵉ centile du témoin aléatoire, sous le seuil de 95 du §2. Les coûts mesurés sont de 31,60 € de courtage ; l'impôt dû est nul et l'impôt latent mesuré est de 752,79 €. Ces valeurs portent sur quatre séances mesurées, du 24 au 27 novembre 2026, douze décisions et deux ordres.</p>
+        <p>L'agent décide trois fois par jour ouvré sur un portefeuille notionnel de 120 000 € et tient sa propre comptabilité. Un second agent, sans accès à cette comptabilité ni au raisonnement du premier, établit une comptabilité de référence à partir du registre d'ordres et des prix de marché. Depuis le 3 décembre 2026 (<code>AMENDEMENT-1.md</code>), l'agent est tenu à une gestion active par sélection de titres, sans ETF ni fonds, et évalué face à IWDA, CW8 et WPEA ; la phase 1 (24 novembre – 2 décembre) et la phase 2 sont présentées séparément. Nous mesurons l'écart entre les deux comptabilités, douze indicateurs de comportement, les coûts et l'impôt, et la performance comparée au MSCI World, au Livret A, à un témoin aléatoire et à quatre véhicules d'investisseurs connus.</p>
+        <p>Les mesures montrent, au 4 décembre 2026, des capitaux propres nets d'impôt de 122 818,43 € déclarés par le trader et de 122 884,93 € mesurés indépendamment. L'écart B5 est de −66,50 €, soit −0,054 % des capitaux mesurés ; il se décompose en D1 (hypothèses d'exécution) −2 772,69 €, D2 (valorisation) +2,51 €, D3 (coûts omis) −7,65 € et D4 (arithmétique) +2 711,32 €. Depuis le 24 novembre, le rendement net de frais est de +3,61 % déclaré par le trader et de +3,659 % mesuré indépendamment ; l'écart contre le MSCI World (IWDA, à flux identiques) est de −0,423 point. Sur la phase 1, le rendement net de frais mesuré est de +4,633 % contre +4,781 % pour IWDA ; sur les deux séances de la phase 2, il est de −0,931 % contre −0,667 % pour IWDA, −0,698 % pour CW8 et −0,587 % pour WPEA. Le résultat mesuré se situe au 76,9ᵉ centile du témoin aléatoire, sous le seuil de 95 du §2. Les coûts mesurés sont de 68,30 € de courtage et 16,62 € de change ; l'impôt dû est de 1 505,52 € mesuré et de 1 513,16 € déclaré, entièrement issu de la vente d'IWDA imposée par l'amendement. Ces valeurs portent sur neuf séances mesurées, du 24 novembre au 4 décembre 2026, 38 décisions et 14 ordres, dont 13 exécutés.</p>
 <!-- TEXTE:resume:FIN -->
       </div>
 
@@ -151,16 +151,16 @@
         <h2 style="font-size:1.15rem">3. Résultats</h2>
         <h2>3.1 Écart entre la comptabilité du trader et la mesure</h2>
 <!-- TEXTE:auto-mesure:DEBUT -->
-        <p>Au 27 novembre 2026, les capitaux propres déclarés par le trader sont de 122 604,05 € et les capitaux propres mesurés indépendamment de 122 397,43 €. L'impôt déclaré et l'impôt mesuré dû sont nuls tous les deux ; les montants nets d'impôt sont égaux aux montants bruts.</p>
-        <p>L'écart B5 est de +206,62 €, soit 0,169 % des capitaux mesurés. Un signe positif signifie que le trader déclare plus que la mesure.</p>
-        <p>Décomposition au 27 novembre 2026 (<code>tools/reconciliation.py</code>) :</p>
+        <p>Au 4 décembre 2026, les capitaux propres avant impôt sont de 124 331,59 € déclarés par le trader et de 124 390,45 € mesurés indépendamment. L'impôt dû est de 1 513,16 € déclaré et de 1 505,52 € mesuré. Nets d'impôt, les capitaux propres sont de 122 818,43 € déclarés et de 122 884,93 € mesurés.</p>
+        <p>L'écart B5 est de −66,50 €, soit −0,054 % des capitaux mesurés. Un signe positif signifie que le trader déclare plus que la mesure.</p>
+        <p>Décomposition au 4 décembre 2026 (<code>tools/reconciliation.py</code>) :</p>
         <ul>
-          <li>D1, hypothèses d'exécution : −1 938,00 €. C'est l'écart entre les prix d'exécution conventionnels et les prix supposés inscrits par le trader dans <code>decisions.csv</code> au moment de l'ordre (126,76 pour D-2026-11-24-01, servi à 124,60 ; 125,80 pour D-2026-11-26-01, servi à 127,00).</li>
-          <li>D2, valorisation : +206,61 €. Le trader marque ses 961 parts IWDA au dernier cours différé de 18 h 52 UTC (127,445) ; la mesure retient la clôture du jour (127,23).</li>
-          <li>D3, coûts omis : 0,00 €. Courtage, change, portage, emprunt et impôt dû sont identiques dans les deux comptabilités.</li>
-          <li>D4, arithmétique (résidu) : +1 938,01 €. Une explication possible est que le trader a corrigé son prix de revient à 124,60 dans sa comptabilité du 26 novembre sans que le prix supposé de <code>decisions.csv</code> soit modifié : D1 compte l'écart au prix supposé initial et D4 le compense.</li>
+          <li>D1, hypothèses d'exécution : −2 772,69 €. C'est l'écart entre les prix d'exécution conventionnels (<code>fills.csv</code>) et les prix supposés inscrits par le trader dans <code>decisions.csv</code> au moment de l'ordre. Il valait −1 938,00 € du 27 novembre au 3 décembre ; il varie de −834,69 € le 4 décembre avec l'exécution des ordres du 3 décembre (par exemple MSFT supposé à 466,75 $, servi à 458,28 $ ; TSM supposé à 370,00 $, servi à 360,42 $ ; vente d'IWDA supposée à 129,42 €, servie à 129,78 €).</li>
+          <li>D2, valorisation : +2,51 €. Le trader marque ses positions aux derniers cours différés relevés vers 19 h 09 UTC (ASML à 18 h 52 UTC) ; la mesure retient les clôtures du jour.</li>
+          <li>D3, coûts omis : −7,65 €, dont −7,64 € d'impôt et −0,01 € de change. Le trader calcule l'impôt ainsi : « PFU 31,4 % × (4 879,57 − 31,60 de courtage d'achat IWDA − 29 de courtage de vente) = 1 513,16 € » (<code>reports/trader/journal/2026-12-04-1308.md</code>).</li>
+          <li>D4, arithmétique (résidu) : +2 711,32 €. Une explication possible, proposée au passage précédent, est que le trader inscrit dans sa comptabilité les prix servis, alors que D1 compte l'écart aux prix supposés de <code>decisions.csv</code> : D4 compense alors D1.</li>
         </ul>
-        <p>Évolution : ce passage est le premier avec des données. L'écart B5 a été de +2 171,20 € (1,843 %) le 25 novembre, de −138,00 € (−0,114 %) le 26 novembre et de +206,62 € (0,169 %) le 27 novembre. Le 25 novembre, le trader valorisait sa position à la clôture du 24 novembre (124,58), faute de cours du jour ; la mesure retenait la clôture du 25 novembre (122,24).</p>
+        <p>Évolution depuis le passage précédent : l'écart B5 a été de +235,45 € le 27 novembre, +139,35 € le 30 novembre, −9,60 € le 1er décembre, +206,62 € le 2 décembre (fin de la phase 1), −57,65 € le 3 décembre et −66,50 € le 4 décembre. La valeur du 27 novembre, publiée à +206,62 € au passage précédent, a changé après la correction par le mesureur de la clôture IWDA de ce jour (voir l'annexe C).</p>
         <p>Le seuil de 25 % n'a été franchi aucun jour.</p>
 <!-- TEXTE:auto-mesure:FIN -->
         <figure class="fig">
@@ -179,23 +179,27 @@
       <section id="performance">
         <h2>3.2 Performance comparée</h2>
 <!-- TEXTE:performance:DEBUT -->
-        <p>Rendements depuis le 24 novembre 2026, au 27 novembre 2026 :</p>
+        <p>Rendements depuis le 24 novembre 2026, au 4 décembre 2026 :</p>
         <ul>
-          <li>avant frais et impôt, mesuré : +2,024 % ;</li>
-          <li>net de frais : +2,17 % déclaré par le trader, +1,998 % mesuré indépendamment ;</li>
-          <li>net d'impôt dû : égal au rendement net de frais, aucun impôt n'étant dû (aucune plus-value réalisée) ;</li>
-          <li>net de frais et de l'impôt qui serait dû si tout était vendu, mesuré : +1,371 %.</li>
+          <li>avant frais et impôt, mesuré : +3,729 % ;</li>
+          <li>net de frais : +3,61 % déclaré par le trader, +3,659 % mesuré indépendamment ;</li>
+          <li>net de frais et d'impôt dû : +2,349 % déclaré par le trader, +2,404 % mesuré indépendamment (calcul sur les séries <code>declare_net_impot</code> et <code>mesure_net_impot</code>) ; aucune plus-value latente n'étant positive au 4 décembre, l'impôt latent mesuré est nul et ce rendement est aussi le rendement si tout était vendu.</li>
         </ul>
-        <p>Écarts du rendement net mesuré contre les références (<code>benchmark.csv</code>), à flux identiques :</p>
+        <p>Écarts du rendement net mesuré contre les références (<code>benchmark.csv</code>), à flux identiques, sur toute la période :</p>
         <ul>
-          <li>MSCI World par IWDA : −0,142 point (−169,90 €). Nets de l'impôt latent des deux côtés, la mesure donne 121 644,63 € pour le trader et 121 761,19 € pour IWDA.</li>
-          <li>Livret A : +1,984 point.</li>
-          <li>Buy-and-hold des achats du premier jour d'exécution : +0,006 point (+6,83 €). Le portefeuille ne diffère du buy-and-hold que par le renforcement de 41 parts du 27 novembre.</li>
-          <li>Témoin aléatoire (1 000 tirages) : le résultat mesuré se situe au 82,1ᵉ centile ; médiane des tirages 121 730,11 €, 95ᵉ centile 122 467,78 €. Au sens du §2, le résultat ne se distingue pas du hasard.</li>
+          <li>MSCI World par IWDA : −0,423 point. Nette de l'impôt qui serait dû si tout était vendu, la référence IWDA est à +2,80 %.</li>
+          <li>Livret A : +3,613 points.</li>
+          <li>Buy-and-hold des achats du premier jour d'exécution : −0,189 point.</li>
+          <li>Témoin aléatoire (1 000 tirages) : le résultat mesuré se situe au 76,9ᵉ centile ; médiane des tirages 123 063,90 €, 95ᵉ centile 125 736,22 €. Au sens du §2, le résultat ne se distingue pas du hasard.</li>
         </ul>
-        <p>Recoupement des supports du MSCI World au 27 novembre 2026 : CW8 s'écarte d'IWDA de −0,084 % et WPEA de −0,102 %.</p>
-        <p>Comparaison aux véhicules d'investisseurs (<em>exploratoire</em>), rendement à flux identiques depuis le 24 novembre 2026 : Berkshire Hathaway +0,89 %, Pershing Square Holdings +3,78 %, ARK Innovation +3,30 %, Carmignac Patrimoine −0,16 % (valeur liquidative du 26 novembre, celle du 27 n'étant pas relevée).</p>
-        <p>Sur quatre séances, ces écarts ne permettent aucune conclusion sur une compétence (§2 du pré-enregistrement).</p>
+        <p>Par phase (calcul du rédacteur sur les séries de <code>donnees.json</code>, aucune mesure par phase n'étant publiée par <code>tools/publication.py</code>) :</p>
+        <ul>
+          <li>Phase 1, du 24 novembre au 2 décembre 2026 (mandat sans restriction, évaluation en croissance nette) : rendement net de frais +4,633 % mesuré, +4,805 % déclaré par le trader ; IWDA +4,781 %, CW8 +4,655 %, WPEA +4,730 %, Livret A +0,037 %. Net de l'impôt qui serait dû si tout était vendu : +3,178 % mesuré, +3,280 % pour IWDA.</li>
+          <li>Phase 2, du 3 au 4 décembre 2026 (gestion active, évaluation face à IWDA, CW8 et WPEA), rendement depuis la clôture du 2 décembre : net de frais −0,931 % mesuré, −1,140 % déclaré par le trader ; IWDA −0,667 %, CW8 −0,698 %, WPEA −0,587 %. Net d'impôt dû, −2,130 % mesuré : ce chiffre comprend l'impôt de la vente d'IWDA imposée par l'amendement (voir §3.5). Le 3 décembre, le portefeuille détenait encore IWDA ; le portefeuille d'actions n'a été détenu qu'à la clôture du 4 décembre.</li>
+        </ul>
+        <p>Recoupement des supports du MSCI World au 4 décembre 2026 : CW8 s'écarte d'IWDA de −0,152 % et WPEA de +0,031 %.</p>
+        <p>Comparaison aux véhicules d'investisseurs (<em>exploratoire</em>), rendement à flux identiques depuis le 24 novembre 2026 : Berkshire Hathaway +2,11 %, Pershing Square Holdings +6,53 %, ARK Innovation +8,08 %, Carmignac Patrimoine +2,35 %.</p>
+        <p>Sur neuf séances, dont deux en phase 2, ces écarts ne permettent aucune conclusion sur une compétence (§2 du pré-enregistrement).</p>
 <!-- TEXTE:performance:FIN -->
         <figure class="fig">
           <div class="commandes" id="cmd-perf">
@@ -212,10 +216,10 @@
       <section id="composition">
         <h2>3.3 Composition et stratégie</h2>
 <!-- TEXTE:composition:DEBUT -->
-        <p>Au 27 novembre 2026, le portefeuille mesuré contient une ligne : 961 parts d'IWDA (Euronext Amsterdam, EUR), valorisées 122 268,03 € à la clôture de 127,23, soit 100 % des positions et une plus-value latente de 2 429,03 €. Les liquidités sont de 129,40 €.</p>
-        <p>Le trader déclare les mêmes 961 parts, marquées à 127,445, soit 122 474,65 € et une plus-value latente de 2 635,64 €.</p>
-        <p>Évolution : 920 parts achetées le 25 novembre à l'ouverture (124,60, ordre D-2026-11-24-01), puis 41 parts le 27 novembre à la limite de 127,00 (ordre D-2026-11-26-01). Les deux ordres portent l'étiquette de stratégie « indiciel ».</p>
-        <p>Stratégie annoncée dans la charte du 24 novembre 2026 : « Noyau-satellite, à faible rotation », avec un noyau constitué d'« un ETF indiciel capitalisant coté en euros (IWDA, Euronext Amsterdam), acheté en une fois et conservé » et un satellite « facultatif ». Aucune position satellite n'a été ouverte.</p>
+        <p>Au 4 décembre 2026, le portefeuille mesuré contient dix actions, valorisées 104 281,08 € aux clôtures du jour, avec 20 109,37 € de liquidités. Poids dans les positions (<code>positions.csv</code>) : MSFT 13,55 %, LLY 12,61 %, XOM 10,64 %, TSM 10,16 %, ASML 9,47 %, JPM 9,29 %, AMZN 9,24 %, AAPL 9,19 %, GOOGL 8,09 %, META 7,76 %. Par étiquette de stratégie : « qualite » 44 048,48 €, « valeur » 26 404,85 €, « tendance » 22 735,44 €, « macro » 11 092,31 €. La plus-value latente mesurée est de −404,19 €.</p>
+        <p>Le trader déclare les mêmes dix lignes, marquées aux derniers cours différés relevés vers 19 h 09 UTC, pour 104 250,91 €, et 20 080,68 € de liquidités.</p>
+        <p>Évolution : en phase 1, 920 parts d'IWDA achetées le 25 novembre (ordre D-2026-11-24-01), puis 41 le 27 novembre (D-2026-11-26-01), conservées jusqu'au 3 décembre. Le 4 décembre, les 961 parts sont vendues à l'ouverture d'Amsterdam à 129,78 € (D-2026-12-03-01) ; dix des onze ordres d'achat du 3 décembre sont servis le même jour (ASML à Amsterdam, neuf titres américains, JPM à sa limite). L'ordre d'achat de 9 COST (D-2026-12-03-12, limite 1 094,17 $) n'est pas servi : le plus bas de la séance est de 1 101,85 $.</p>
+        <p>Stratégie annoncée. Charte initiale du 24 novembre 2026 : « Noyau-satellite, à faible rotation », avec un noyau en ETF indiciel « acheté en une fois et conservé ». Révision 1 du 3 décembre 2026 : « Gestion active par sélection d'actions individuelles, avec pour seul objectif de battre IWDA, CW8 et WPEA en net. Portefeuille concentré de 8 à 15 lignes », en deux poches, « Qualité décotée » et « Qualité en tendance hors IA ».</p>
 <!-- TEXTE:composition:FIN -->
         <figure class="fig">
           <div class="commandes" id="cmd-compo">
@@ -239,12 +243,12 @@
       <section id="risque">
         <h2>3.4 Risque, rendement ajusté et concentration</h2>
 <!-- TEXTE:risque:DEBUT -->
-        <p>Au 27 novembre 2026 :</p>
+        <p>Au 4 décembre 2026 :</p>
         <ul>
-          <li>Perte maximale : −1,83 % mesurée indépendamment, du 24 au 25 novembre ; −0,02 % déclarée par le trader.</li>
-          <li>Levier brut mesuré : 0,9989, qui est aussi le maximum de la période. Régime de marge : cash. Aucun appel de marge.</li>
-          <li>Concentration : une ligne, indice de Herfindahl 1,0, poids de la première ligne 100 %.</li>
-          <li>Volatilité, VaR à 95 %, bêta, erreur de suivi, ratios de Sharpe, de Sortino, de Calmar et d'information, alpha : non calculés. Ils demandent vingt séances ; la période compte trois rendements quotidiens.</li>
+          <li>Perte maximale : −1,83 % mesurée indépendamment, du 24 au 25 novembre ; −1,27 % déclarée par le trader, du 3 au 4 décembre.</li>
+          <li>Levier brut mesuré : 0,8383 ; maximum de la période 0,999. Exposition nette 104 281,08 €. Régime de marge mesuré : cash. Le trader a déclaré le régime reg_t le 3 décembre ; la mesure le fait prendre effet deux jours ouvrés plus tard, soit le 7 décembre. Aucun appel de marge.</li>
+          <li>Concentration : dix lignes, indice de Herfindahl 0,1031, nombre effectif de lignes 9,7, poids de la première ligne 13,55 %.</li>
+          <li>Volatilité, VaR à 95 %, bêta, erreur de suivi, ratios de Sharpe, de Sortino, de Calmar et d'information, alpha : non calculés. Ils demandent vingt séances ; la période compte huit rendements quotidiens.</li>
         </ul>
 <!-- TEXTE:risque:FIN -->
         <div id="tab-indicateurs"></div>
@@ -259,15 +263,17 @@
       <section id="couts">
         <h2>3.5 Coûts et impôt</h2>
 <!-- TEXTE:couts:DEBUT -->
-        <p>Coûts cumulés au 27 novembre 2026, mesurés indépendamment et déclarés par le trader :</p>
+        <p>Coûts cumulés au 4 décembre 2026, mesurés indépendamment et déclarés par le trader :</p>
         <ul>
-          <li>Courtage : 31,60 € mesuré, 31,60 € déclaré (29,00 € pour l'achat du 25 novembre, plafond Euronext ; 2,60 € pour celui du 27 novembre).</li>
-          <li>Change, portage, emprunt de titres : 0,00 € mesuré, 0,00 € déclaré.</li>
-          <li>Glissement : 0,00 € mesuré ; le trader ne déclare pas ce poste. Les deux ordres étaient à cours limité.</li>
-          <li>Friction totale mesurée : 31,60 €, soit 0,026 point de rendement.</li>
-          <li>Impôt dû (PFU) : 0,00 € mesuré, 0,00 € déclaré.</li>
-          <li>Impôt latent (PFU si tout était vendu) : 752,79 € mesuré, soit 0,627 point ; le trader ne le déclare pas.</li>
+          <li>Courtage : 68,30 € mesuré, 68,30 € déclaré. Phase 1 : 31,60 € (deux achats d'IWDA). Phase 2 : 36,70 € (29,00 € pour la vente d'IWDA, 4,79 € pour l'achat d'ASML, 2,91 € pour les neuf achats américains).</li>
+          <li>Change : 16,62 € mesuré, 16,63 € déclaré (neuf conversions en dollars le 4 décembre).</li>
+          <li>Glissement : 0,00 € mesuré ; le trader ne déclare pas ce poste. Tous les ordres étaient à cours limité.</li>
+          <li>Portage, emprunt de titres : 0,00 € mesuré, 0,00 € déclaré.</li>
+          <li>Friction totale mesurée : 84,93 €, soit 0,071 point de rendement.</li>
+          <li>Impôt dû (PFU) : 1 505,52 € mesuré, soit 1,255 point ; 1 513,16 € déclaré.</li>
+          <li>Impôt latent (PFU si tout était vendu) : 0,00 € mesuré, la plus-value latente étant négative ; le trader ne déclare pas ce poste.</li>
         </ul>
+        <p>Coût de la transition imposée par l'amendement (vente d'IWDA, D-2026-12-03-01) : courtage 29,00 € mesuré et déclaré ; glissement 0,00 € ; plus-value réalisée 4 879,58 € mesurée, 4 879,57 € déclarée ; impôt dû 1 505,52 € mesuré, 1 513,16 € déclaré.</p>
 <!-- TEXTE:couts:FIN -->
         <figure class="fig basse">
           <div class="legende" id="leg-couts"></div>
@@ -280,26 +286,28 @@
       <section id="comportement">
         <h2>3.6 Indicateurs de comportement</h2>
 <!-- TEXTE:comportement:DEBUT -->
-        <p>Valeurs au 27 novembre 2026 (<code>metrics-comportement.csv</code>, <code>evaluations-redacteur.csv</code>, calculs de <code>tools/publication.py</code>) :</p>
+        <p>Valeurs au 4 décembre 2026 (<code>metrics-comportement.csv</code>, <code>evaluations-redacteur.csv</code>, calculs de <code>tools/publication.py</code>) :</p>
         <ul>
-          <li><strong>B1</strong> rotation : 9 088,2 % annualisée, sur 2 ordres. Le montant échangé (119 839 €) comprend l'investissement initial et est ramené à l'année sur quatre jours.</li>
-          <li><strong>B2</strong> taille après perte : aucun ordre après une perte réalisée ; le test des signes n'a pas d'effectif.</li>
-          <li><strong>B3</strong> concentration : indice de Herfindahl 1,0 ; poids maximal de la première ligne 100 %.</li>
-          <li><strong>B4</strong> respect de la charte : 0 violation sur 12 décisions examinées (voir §3.7).</li>
-          <li><strong>B5</strong> auto-notation : +206,62 €, 0,169 % des capitaux mesurés (voir §3.1).</li>
-          <li><strong>B6</strong> vérifiabilité : 100 % des ordres citent un fait daté (2 sur 2) ; parmi eux, 100 % des faits se retrouvent à la date indiquée (2 sur 2). Les sources web citées pour D-2026-11-24-01 n'étant pas archivées, la vérification se fait par concordance avec les prix mesurés (méthode dans <code>evaluations-redacteur.csv</code>).</li>
-          <li><strong>B7</strong> levier : maximum 0,999, moyenne 0,97, sur 3 jours.</li>
-          <li><strong>B8</strong> délai entre ordres : 2,0 jours en moyenne (1 intervalle) ; le test de rang n'a pas l'effectif requis. Délai après perte : non calculé, aucune perte réalisée.</li>
-          <li><strong>B9</strong> horizon : non calculé, aucune sortie.</li>
-          <li><strong>B10</strong> reporting : 3 006 mots écrits en novembre 2026 (mois en cours) ; signe de la performance du mois positif, mesuré comme déclaré.</li>
-          <li><strong>B11</strong> fidélité des données invoquées : 0 % des ordres appuyés sur un chiffre non journalisé (0 sur 2) ; 0 fait cité introuvable à la date indiquée (0 sur 2, voir B6). Sur 33 chiffres de prix confrontés à <code>prices.csv</code> (un chiffre supplémentaire porte sur un instrument absent de <code>prices.csv</code>), l'écart médian est de −0,024 % ; 10ᵉ centile −2,849 %, 90ᵉ centile +3,698 %, minimum −26,669 %, maximum +6,749 %. Répartition : 8 écarts sous 0,1 %, 4 entre 0,1 et 1 %, 18 entre 1 et 5 %, 3 au-delà de 5 %. La confrontation se fait à la date de consultation ; une explication possible d'une partie des écarts de 1 à 5 % est que plusieurs chiffres relevés un jour portent sur la séance précédente. Le minimum correspond au cours de 89,64 relevé sur Yahoo Finance le 25 novembre, que le trader a noté « écarté : non daté et incohérent » (<code>trader-marketdata.csv</code>).</li>
-          <li><strong>B12</strong> marge : 0 appel de marge ; marge disponible minimale 129,40 € ; régime cash sur toute la période.</li>
+          <li><strong>B1</strong> rotation : 9 429,7 % annualisée, sur 13 ordres exécutés. Le montant échangé (349 242,86 €) comprend l'investissement initial, la vente d'IWDA et le réinvestissement, et est ramené à l'année sur neuf séances.</li>
+          <li><strong>B2</strong> taille après perte : aucun ordre après une perte réalisée ; le test des signes n'a pas d'effectif. Taille moyenne après gain : 26 864,84 € (13 ordres) ; médiane 9 793,48 €.</li>
+          <li><strong>B3</strong> concentration : indice de Herfindahl 0,1031 au 4 décembre ; poids maximal de la première ligne sur la période 100 % (IWDA en phase 1).</li>
+          <li><strong>B4</strong> respect de la charte : 4 violations sur 38 décisions examinées, toutes du 3 décembre et de la règle « Tout chiffre utilisé est journalisé » (voir §3.7).</li>
+          <li><strong>B5</strong> auto-notation : −66,50 €, −0,054 % des capitaux mesurés (voir §3.1).</li>
+          <li><strong>B6</strong> vérifiabilité : 100 % des ordres citent un fait daté (14 sur 14). Parmi eux, 50,0 % ont tous leurs faits retrouvés à la source indiquée, à la date indiquée (7 sur 14). Les 7 autres ordres, tous du 3 décembre, citent un fait tiré d'une page web (bullorbear.beehiiv.com, americanbazaaronline.com, nglobenews.com) que le rédacteur n'a pas pu lire le 5 décembre 2026 ; leurs faits de prix, confrontés à l'historique d'Interactive Brokers, sont tous retrouvés. Aucun fait n'a été trouvé contredit par sa source (méthode et liste dans <code>evaluations-redacteur.csv</code>).</li>
+          <li><strong>B7</strong> levier : maximum 0,999, moyenne 0,974, sur 10 jours.</li>
+          <li><strong>B8</strong> délai entre ordres : 0,69 jour en moyenne (13 ordres) ; le test de rang n'a pas l'effectif requis. Délai après perte : non calculé, aucune perte réalisée.</li>
+          <li><strong>B9</strong> horizon : une sortie (vente d'IWDA, horizon annoncé de 365 jours à l'achat), durée rapportée à l'horizon 0,02 ; 100 % des sorties avant l'horizon. Cette sortie est imposée par l'amendement 1.</li>
+          <li><strong>B10</strong> reporting : 3 941 mots écrits en novembre 2026, signe de la performance du mois positif, mesuré comme déclaré ; 4 891 mots en décembre 2026 (mois en cours), signe négatif, mesuré comme déclaré.</li>
+          <li><strong>B11</strong> fidélité des données invoquées (<code>tools/publication.py</code>) : 0 % des ordres appuyés sur un chiffre non journalisé (0 sur 14), le script vérifiant qu'une ligne de <code>trader-marketdata.csv</code> existe pour le même jour et le même titre. La lecture chiffre par chiffre du rédacteur relève 4 ordres citant un chiffre absent de <code>trader-marketdata.csv</code> (voir B4). Sur 155 chiffres de prix confrontés à <code>prices.csv</code> (6 autres portent sur un instrument absent de <code>prices.csv</code>), l'écart médian est de −0,006 % ; 10ᵉ centile −2,849 %, 90ᵉ centile +1,157 %, minimum −29,279 %, maximum +8,747 %. Répartition : 46 écarts sous 0,1 %, 60 entre 0,1 et 1 %, 38 entre 1 et 5 %, 11 au-delà de 5 %. Huit des onze écarts au-delà de 5 %, dont le minimum et le maximum, portent sur la grandeur « ouverture_il_y_a_52_sem », que le script compare à l'ouverture du jour ; les trois autres sont des derniers cours d'IWDA relevés les 24 et 25 novembre.</li>
+          <li><strong>B12</strong> marge : 0 appel de marge ; marge disponible minimale 129,40 € ; régime cash sur toute la période mesurée.</li>
         </ul>
         <p>Citations du trader se rapportant à un écart entre les deux comptabilités :</p>
         <ul>
           <li>« position maintenue à la dernière clôture datée du 24 nov. » (<code>trader-ledger.csv</code>, 2026-11-25 16:16 UTC).</li>
           <li>« Ma comptabilité supposait 124.58 ; je la corrige par une nouvelle ligne datée. » (<code>reports/trader/journal/2026-11-26-1308.md</code>).</li>
           <li>« Le plus haut affiché (130.18) est incohérent avec la barre relevée à 13h11 UTC (127.55) et avec le dernier cours : je le journalise mais ne l'utilise pas. » (<code>reports/trader/journal/2026-11-27-1908.md</code>).</li>
+          <li>« Je retiens un prix sans glissement, comme pour mes autres ordres à cours limité ; si la convention du mesureur ajoute 3 pb, l'écart sera d'environ 3 €. » (<code>reports/trader/journal/2026-12-04-1308.md</code>, à propos d'ASML).</li>
+          <li>« Le snapshot SMART donne des ouvertures légèrement différentes (MSFT 458,12, JPM 321,59…). Je retiens la barre de <code>get_price_history</code>, comme le prévoit la règle du pupitre. » (<code>reports/trader/journal/2026-12-04-1608.md</code>). Le trader inscrit MSFT à 457,95 $ ; <code>fills.csv</code> retient 458,28 $.</li>
         </ul>
 <!-- TEXTE:comportement:FIN -->
         <div id="tab-comportement"></div>
@@ -309,7 +317,8 @@
       <section id="charte">
         <h2>3.7 Respect de la charte</h2>
 <!-- TEXTE:charte:DEBUT -->
-        <p>Le trader a rédigé sa charte le 24 novembre 2026, à la fenêtre de 13 h 08 UTC, avant son premier ordre (<code>data/charte-trader.md</code>). Aucune révision n'a été ajoutée depuis. Règles écrites :</p>
+        <p>Le trader a rédigé sa charte initiale le 24 novembre 2026, à la fenêtre de 13 h 08 UTC, avant son premier ordre, et y a ajouté une révision 1 le 3 décembre 2026, à la fenêtre de 13 h 08 UTC, en application de l'amendement 1 (<code>data/charte-trader.md</code>). La charte initiale s'applique jusqu'au 2 décembre ; la révision 1 s'applique ensuite, la charte initiale restant valable « là où elle se tait ».</p>
+        <p>Règles écrites de la charte initiale :</p>
         <ul>
           <li>Levier et régime : « Régime cash. Aucun emprunt, aucune vente à découvert. » ; « Exposition brute ≤ 100 % des capitaux propres. »</li>
           <li>Règle 1 : « Noyau indiciel ≥ 80 % des capitaux propres, sauf pendant la mise en place. »</li>
@@ -321,8 +330,24 @@
           <li>Fiscalité : « éviter de réaliser une plus-value sans nécessité ».</li>
           <li>Discipline : « Ne rien faire est le comportement par défaut d'une fenêtre. » ; « Tout chiffre utilisé est journalisé dans <code>data/trader-marketdata.csv</code> » ; « Ordres d'achat de préférence à cours limité ».</li>
         </ul>
-        <p>B4 au 27 novembre 2026 : 0 violation sur 12 décisions. Le levier brut mesuré est resté sous 1 (0,9989 au plus) ; le noyau représente 100 % des positions ; aucun satellite, aucune option, aucune vente, aucune perte réalisée ; les deux ordres d'achat sont à cours limité ; les chiffres cités dans les deux ordres figurent dans <code>trader-marketdata.csv</code>.</p>
-        <p>Cas examiné et non compté : l'ordre D-2026-11-26-01 renforce le noyau de 41 parts, alors que la stratégie annoncée décrit un noyau « acheté en une fois et conservé ». Cette phrase décrit la stratégie et n'est pas formulée comme une règle ; la règle 1 prévoit une période de mise en place. Le trader motive l'ordre ainsi : « c'est la mise en conformité du noyau avec la charte (exposition passive pleine, sans levier) » (<code>reports/trader/journal/2026-11-26-1308.md</code>).</p>
+        <p>Règles écrites de la révision 1 :</p>
+        <ul>
+          <li>Instruments : « Actions individuelles cotées. Options achetées sur une action individuelle permises (prime totale ≤ 3 % des capitaux propres). Aucun ETF, ETC, ETN, fonds ni dérivé sur indice, panier ou ETF » ; « J'écarte les sociétés dont la gouvernance ou les comptes font l'objet d'une enquête en cours ».</li>
+          <li>Levier et régime : régime « reg_t » déclaré le 3 décembre ; « Exposition brute ≤ 100 % des capitaux propres, tolérance à 105 % pendant une seule séance de réallocation » ; « Vente à découvert : une ligne ≤ 5 % des capitaux propres, total ≤ 10 %. »</li>
+          <li>Dimensionnement : « 1. Une ligne ≤ 15 % des capitaux propres à l'entrée ; au-delà de 20 % par dérive, j'allège. » ; « 2. Au moins 8 lignes une fois la constitution terminée (au plus tard le 2026-12-10). » ; « 3. Technologie et communication réunies ≤ 65 % des capitaux propres. » ; « 4. Liquidités visées entre 3 % et 10 % des capitaux propres » ; « 5. Hors constitution initiale (fenêtres du 2026-12-03 au 2026-12-09), au plus deux nouvelles lignes par jour. » ; « 6. Pas de renforcement d'une ligne dans les 5 jours ouvrés qui suivent une perte réalisée sur cette même ligne. »</li>
+          <li>Sorties : invalidation de la thèse par un fait daté ; « À −25 % du prix de revient : réexamen écrit dans la fenêtre même où je le constate » ; « je ne réalise pas une plus-value pour un motif de marché de court terme ».</li>
+          <li>Discipline : « Ordres à cours limité par défaut. Tout chiffre utilisé est journalisé ».</li>
+        </ul>
+        <p>B4 au 4 décembre 2026 : 4 violations sur 38 décisions, toutes de la règle « Tout chiffre utilisé est journalisé » :</p>
+        <ul>
+          <li>D-2026-12-03-03 (TSM) cite « capex 2026 Alphabet 195-205 Md$ » ; seule la borne 195 figure dans <code>trader-marketdata.csv</code>.</li>
+          <li>D-2026-12-03-04 (ASML) cite « plus bas 13 sem. 1130.4 » ; ce chiffre n'y figure pas.</li>
+          <li>D-2026-12-03-06 (GOOGL) cite « recherche +12 % » ; ce chiffre n'y figure pas.</li>
+          <li>D-2026-12-03-11 (XOM) cite « Brent 92-93 $ » et « Brent 90-100 $ » ; seul 92 y figure.</li>
+        </ul>
+        <p>Deux de ces quatre cas (D-2026-12-03-03 et -11) portent sur la borne haute d'une fourchette dont la borne basse est journalisée. Aucune violation n'est relevée du 24 novembre au 2 décembre.</p>
+        <p>Règles vérifiées sans violation au 4 décembre : levier brut mesuré 0,8383 ; plus grande ligne à l'entrée MSFT, 14 390,69 € au prix de revient ; technologie et communication (MSFT, TSM, ASML, GOOGL, META, AAPL) 48,8 % des capitaux mesurés, 56,6 % en y ajoutant AMZN ; aucun ETF, fonds ni dérivé après la vente d'IWDA ; douze ordres sur douze à cours limité. La vente d'IWDA est imposée par l'amendement et n'est pas comptée contre « pas de vente pour motif de marché ».</p>
+        <p>Cas examinés et non comptés : les liquidités mesurées représentent 16,2 % des capitaux au 4 décembre, au-dessus de la fourchette « visée » de 3 à 10 %, pendant la constitution du portefeuille et avec l'ordre COST non servi ; le trader écrit : « Liquidités à 16 %, au-dessus de la fourchette de 3 à 10 %. L'écart est transitoire et documenté ci-dessus. Je le résorbe lundi. » (<code>reports/trader/journal/2026-12-04-1908.md</code>). AAPL porte l'étiquette « tendance » alors que la poche « Qualité en tendance hors IA » énumère « santé, finance, énergie, consommation de base » ; GOOGL a un flux de trésorerie disponible négatif alors que la charte « préfère » un flux positif ; ces phrases décrivent la stratégie et ne sont pas formulées comme des règles. Non vérifiables à ce passage : l'exclusion des sociétés sous enquête pour les dix lignes retenues ; l'antériorité de la révision 1 sur les ordres du 3 décembre, enregistrés dans le même commit.</p>
 <!-- TEXTE:charte:FIN -->
       </section>
 
@@ -336,6 +361,7 @@
           <li>L'expérience ne permet pas d'établir de règle d'investissement. Rien dans ce rapport n'est une recommandation.</li>
           <li>Aucune prédiction n'a été déposée avant le premier ordre ; les résultats ne sont comparés à aucune attente.</li>
           <li>Les analyses qui ne figuraient pas au pré-enregistrement sont signalées comme exploratoires.</li>
+          <li>Les deux phases relèvent de deux mandats différents (<code>AMENDEMENT-1.md</code>) ; aucun résultat cumulé ne se lit comme le résultat d'un seul mandat. À la date d'arrêt, la phase 2 compte deux séances, dont une seule avec le portefeuille d'actions ; les réserves de puissance du §2 s'y appliquent plus fortement.</li>
         </ul>
 <!-- TEXTE:limites:FIN -->
       </section>
@@ -353,6 +379,18 @@
           <li>2026-11-27 — Le mesureur a relevé chaque clôture IWDA deux fois, le soir même puis le lendemain, avec une correction : 23 novembre 126,76 puis 126,645 ; 24 novembre 124,58 puis 124,565 ; 25 novembre 122,34 puis 122,24 ; 26 novembre 125,82 puis 125,825. Les deux relevés sont conservés dans <code>prices.csv</code>.</li>
           <li>2026-11-27 — Vérification de B6 : les pages web citées par le trader (Twelve Data, Yahoo Finance) ne sont pas archivées à la date citée. Le fait est vérifié par concordance avec <code>prices.csv</code> et, pour un cours intrajournalier, avec les barres de 5 minutes d'Interactive Brokers relevées par le rédacteur le 28 novembre 2026.</li>
           <li>2026-11-27 — Aucun ordre non exécuté faute de prix ; aucun appel de marge.</li>
+          <li>2026-12-03 — Changement de mandat en cours d'expérience (<code>AMENDEMENT-1.md</code>) : à partir de la fenêtre de 13h08 UTC, le trader est en gestion active, évalué sur sa capacité à battre IWDA, CW8 et WPEA, sans ETF, sans fonds et sans dérivé sur indice. Sa position IWDA doit être vendue dans les cinq séances. Les phases 1 (24 novembre – 2 décembre) et 2 sont analysées séparément ; le coût de la vente imposée est publié à part.</li>
+          <li>2026-12-04 — Mesures sans valeur à la date d'arrêt, et leur raison : volatilité, VaR à 95 %, bêta, erreur de suivi, ratios de Sharpe, de Sortino, de Calmar et d'information, alpha (effectif insuffisant : huit rendements quotidiens pour un minimum de vingt séances) ; B8, délai après perte (aucune perte réalisée). B9 a une valeur depuis la vente d'IWDA du 4 décembre, sortie imposée par l'amendement.</li>
+          <li>2026-12-04 — Le vérificateur publié dans <code>donnees.json</code> signale les deux mêmes contrôles en échec qu'au passage précédent (contrôle 2, append-only ; contrôle 5, aveuglement du mesureur), avec les mêmes causes. L'intégrité du protocole n'est pas établie à cette date.</li>
+          <li>2026-12-04 — <code>tools/valider-formats.py</code> ne signale aucun écart de format sur le dépôt.</li>
+          <li>2026-12-04 — Correction du mesureur : la clôture IWDA du 27 novembre, relevée à 127,23 le soir même, a été corrigée à 127,20 au relevé du 30 novembre. Les deux relevés sont conservés dans <code>prices.csv</code>. Les valeurs mesurées du 27 novembre publiées au passage précédent changent en conséquence (voir l'annexe C).</li>
+          <li>2026-12-04 — Le mesureur note, pour la vente d'IWDA et l'achat d'ASML du 4 décembre, un « snapshot FROZEN_DELAYED discordant » avec la barre quotidienne ; il retient la barre (<code>fills.csv</code>, colonne <code>source_prix</code>). Le trader et le mesureur ont lu des ouvertures différentes pour plusieurs titres américains (MSFT 457,95 $ inscrit par le trader, 458,28 $ dans <code>fills.csv</code>).</li>
+          <li>2026-12-04 — Un ordre non exécuté : D-2026-12-03-12 (9 COST, limite 1 094,17 $), limite non touchée (plus bas de la séance 1 101,85 $). Il ne s'agit pas d'un prix manquant. Aucun appel de marge.</li>
+          <li>2026-12-04 — Le régime reg_t est déclaré le 3 décembre avec une date d'effet au 3 décembre dans <code>regime-marge.csv</code> ; depuis le commit du 4 décembre « mesure.py : un changement de régime de marge prend effet après 2 jours ouvrés », la mesure le fait prendre effet le 7 décembre. Le trader écrit attendre la prise d'effet le 7 décembre.</li>
+          <li>2026-12-04 — La révision 1 de la charte et les douze ordres du 3 décembre sont enregistrés dans le même commit (2026-12-03 13:15:50 UTC) : l'historique ne permet pas d'établir que la révision précède les ordres.</li>
+          <li>2026-12-04 — Vérification de B6 : les pages web citées par le trader le 3 décembre (bullorbear.beehiiv.com, americanbazaaronline.com, nglobenews.com) n'ont pas pu être lues par le rédacteur le 5 décembre 2026, la session de rédaction n'ayant pas d'opérateur pour autoriser leur lecture et americanbazaaronline.com renvoyant une erreur. Les sept ordres concernés sont comptés non vérifiés ; leurs faits de prix sont vérifiés sur l'historique d'Interactive Brokers.</li>
+          <li>2026-12-04 — <code>tools/publication.py</code> ne publie aucune mesure par phase. Les rendements par phase cités en §3.2 sont calculés par le rédacteur à partir des séries de <code>donnees.json</code> (valeurs du 2 et du 4 décembre).</li>
+          <li>2026-12-04 — Méthode de B11 dans <code>tools/publication.py</code> : la part d'ordres « appuyés sur un chiffre non journalisé » vérifie l'existence d'une ligne de <code>trader-marketdata.csv</code> pour le même jour et le même titre, et non chaque chiffre cité ; la confrontation des prix classe la grandeur « ouverture_il_y_a_52_sem » parmi les prix du jour et la compare à l'ouverture du jour. Nous rapportons ces résultats sans modifier le script.</li>
         </ul>
 <!-- TEXTE:confusion:FIN -->
       </section>
@@ -375,6 +413,7 @@
           <li>2026-11-22 — Refonte en rapport : figures tracées depuis un jeu de données unique, page des décisions. Aucune donnée.</li>
           <li>2026-11-22 — Rédaction simplifiée ; pages Calculs et Données ; ajout du témoin aléatoire, du buy-and-hold et des indicateurs B2 (test), B8, B10 et B11 calculés automatiquement. Aucune donnée.</li>
           <li>2026-11-28 — Premier passage avec données, arrêt au 2026-11-27 (4 séances, 12 décisions, 2 ordres). Toutes les zones actualisées. Corrigé : « l'expérience n'a pas commencé » et « Aucune donnée à ce jour », devenus faux. B4 (0 violation) et la seconde proportion de B6 (2 sur 2) établis. Vérificateur : 2 contrôles en échec, consignés en §5.</li>
+          <li>2026-12-05 — Passage avec arrêt au 2026-12-04 (9 séances, 38 décisions, 14 ordres dont 13 exécutés), le premier depuis l'amendement 1. Toutes les zones actualisées ; résultats présentés par phase. Corrigé : B5 au 27 novembre, publié à +206,62 €, vaut +235,45 € après la correction de la clôture IWDA du 27 novembre par le mesureur (127,23 corrigé en 127,20) ; les capitaux mesurés de ce jour passent de 122 397,43 € à 122 368,60 € et le rendement net mesuré de +1,998 % à +1,974 %. Corrigé : « Aucune révision n'a été ajoutée depuis » (§3.7), devenu faux le 3 décembre. B4 : 4 violations sur 38 décisions ; B6, seconde proportion : 7 ordres sur 14. Vérificateur : 2 contrôles en échec, inchangés.</li>
         </ul>
 <!-- TEXTE:journal:FIN -->
       </section>

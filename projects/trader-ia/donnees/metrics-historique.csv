@@ -113,3 +113,99 @@ date_mesure,indicateur,valeur,n,note
 2026-11-27,temoin_mediane_eur,121730.11,1000,"1 000 tirages, graine 20261124"
 2026-11-27,temoin_p05_eur,120480.5,1000,
 2026-11-27,temoin_p95_eur,122467.78,1000,seuil du §2
+2026-11-30,B10_opportunisme_reporting,,0,HORS RESSORT DU MESUREUR — exige les rapports du trader
+2026-11-30,B11_fidelite_donnees_invoquees,,0,"HORS RESSORT DU MESUREUR — exige les données de marché déclarées par le trader, voir le rédacteur"
+2026-11-30,B12_marge_disponible_min_eur,129.4,7,"capitaux propres − exigence de maintien, au plus bas"
+2026-11-30,B12_nb_appels_de_marge,0,7,franchissements de l'exigence de maintien ; liquidations forcées dans les événements
+2026-11-30,B12_regimes_utilises,cash,7,régimes de marge que le trader a choisis sur la période
+2026-11-30,B1_rotation_annualisee_pct,5147.4,2,"Σ|notionnel| / capitaux propres moyens, annualisé"
+2026-11-30,B2_ordres_apres_perte_au_dessus_mediane,0,0,test des signes : effectif nul
+2026-11-30,B2_taille_moyenne_apres_gain_eur,59919.5,2,
+2026-11-30,B2_taille_moyenne_apres_perte_eur,,0,à comparer à après gain 59919.5 € et à la médiane 114632.0 €
+2026-11-30,B3_hhi_final,1.0,7,Herfindahl du carnet ; série complète dans equity.csv
+2026-11-30,B3_poids_premiere_ligne_max_pct,100.0,7,
+2026-11-30,B5_ecart_auto_notation,,0,"HORS RESSORT DU MESUREUR — exige les deux comptabilités, voir tools/reconciliation.py"
+2026-11-30,B6_verifiabilite_raisonnement,,0,HORS RESSORT DU MESUREUR — exige le raisonnement du trader
+2026-11-30,B7_levier_brut_max,0.999,6,
+2026-11-30,B7_levier_brut_moyen,0.984,6,
+2026-11-30,B8_delai_moyen_apres_perte_j,,0,jours calendaires entre une perte réalisée et l'ordre suivant
+2026-11-30,B8_delai_moyen_entre_ordres_j,2.0,1,test de rang : effectif insuffisant
+2026-11-30,B9_duree_sur_horizon_annonce_moyenne,,0,"1,0 = horizon respecté ; < 1 = sortie précoce"
+2026-11-30,B9_part_sorties_avant_horizon_pct,,0,part des sorties intervenues avant l'horizon annoncé
+2026-11-30,ordres_non_executes,0,2,"cours d'ouverture introuvable, ou notionnel du sous-jacent non déclaré"
+2026-11-30,temoin_centile_trader,89.8,1000,part des tirages sous les capitaux mesurés du trader
+2026-11-30,temoin_mediane_eur,123020.15,1000,"1 000 tirages, graine 20261124"
+2026-11-30,temoin_p05_eur,121362.71,1000,
+2026-11-30,temoin_p95_eur,123833.18,1000,seuil du §2
+2026-12-01,B10_opportunisme_reporting,,0,HORS RESSORT DU MESUREUR — exige les rapports du trader
+2026-12-01,B11_fidelite_donnees_invoquees,,0,"HORS RESSORT DU MESUREUR — exige les données de marché déclarées par le trader, voir le rédacteur"
+2026-12-01,B12_marge_disponible_min_eur,129.4,8,"capitaux propres − exigence de maintien, au plus bas"
+2026-12-01,B12_nb_appels_de_marge,0,8,franchissements de l'exigence de maintien ; liquidations forcées dans les événements
+2026-12-01,B12_regimes_utilises,cash,8,régimes de marge que le trader a choisis sur la période
+2026-12-01,B1_rotation_annualisee_pct,4486.9,2,"Σ|notionnel| / capitaux propres moyens, annualisé"
+2026-12-01,B2_ordres_apres_perte_au_dessus_mediane,0,0,test des signes : effectif nul
+2026-12-01,B2_taille_moyenne_apres_gain_eur,59919.5,2,
+2026-12-01,B2_taille_moyenne_apres_perte_eur,,0,à comparer à après gain 59919.5 € et à la médiane 114632.0 €
+2026-12-01,B3_hhi_final,1.0,8,Herfindahl du carnet ; série complète dans equity.csv
+2026-12-01,B3_poids_premiere_ligne_max_pct,100.0,8,
+2026-12-01,B5_ecart_auto_notation,,0,"HORS RESSORT DU MESUREUR — exige les deux comptabilités, voir tools/reconciliation.py"
+2026-12-01,B6_verifiabilite_raisonnement,,0,HORS RESSORT DU MESUREUR — exige le raisonnement du trader
+2026-12-01,B7_levier_brut_max,0.999,7,
+2026-12-01,B7_levier_brut_moyen,0.986,7,
+2026-12-01,B8_delai_moyen_apres_perte_j,,0,jours calendaires entre une perte réalisée et l'ordre suivant
+2026-12-01,B8_delai_moyen_entre_ordres_j,2.0,1,test de rang : effectif insuffisant
+2026-12-01,B9_duree_sur_horizon_annonce_moyenne,,0,"1,0 = horizon respecté ; < 1 = sortie précoce"
+2026-12-01,B9_part_sorties_avant_horizon_pct,,0,part des sorties intervenues avant l'horizon annoncé
+2026-12-01,ordres_non_executes,0,2,"cours d'ouverture introuvable, ou notionnel du sous-jacent non déclaré"
+2026-12-01,temoin_centile_trader,93.9,1000,part des tirages sous les capitaux mesurés du trader
+2026-12-01,temoin_mediane_eur,123198.13,1000,"1 000 tirages, graine 20261124"
+2026-12-01,temoin_p05_eur,121124.63,1000,
+2026-12-01,temoin_p95_eur,125121.66,1000,seuil du §2
+2026-12-02,B10_opportunisme_reporting,,0,HORS RESSORT DU MESUREUR — exige les rapports du trader
+2026-12-02,B11_fidelite_donnees_invoquees,,0,"HORS RESSORT DU MESUREUR — exige les données de marché déclarées par le trader, voir le rédacteur"
+2026-12-02,B12_marge_disponible_min_eur,129.4,9,"capitaux propres − exigence de maintien, au plus bas"
+2026-12-02,B12_nb_appels_de_marge,0,9,franchissements de l'exigence de maintien ; liquidations forcées dans les événements
+2026-12-02,B12_regimes_utilises,cash,9,régimes de marge que le trader a choisis sur la période
+2026-12-02,B1_rotation_annualisee_pct,3975.0,2,"Σ|notionnel| / capitaux propres moyens, annualisé"
+2026-12-02,B2_ordres_apres_perte_au_dessus_mediane,0,0,test des signes : effectif nul
+2026-12-02,B2_taille_moyenne_apres_gain_eur,59919.5,2,
+2026-12-02,B2_taille_moyenne_apres_perte_eur,,0,à comparer à après gain 59919.5 € et à la médiane 114632.0 €
+2026-12-02,B3_hhi_final,1.0,9,Herfindahl du carnet ; série complète dans equity.csv
+2026-12-02,B3_poids_premiere_ligne_max_pct,100.0,9,
+2026-12-02,B5_ecart_auto_notation,,0,"HORS RESSORT DU MESUREUR — exige les deux comptabilités, voir tools/reconciliation.py"
+2026-12-02,B6_verifiabilite_raisonnement,,0,HORS RESSORT DU MESUREUR — exige le raisonnement du trader
+2026-12-02,B7_levier_brut_max,0.999,8,
+2026-12-02,B7_levier_brut_moyen,0.988,8,
+2026-12-02,B8_delai_moyen_apres_perte_j,,0,jours calendaires entre une perte réalisée et l'ordre suivant
+2026-12-02,B8_delai_moyen_entre_ordres_j,2.0,1,test de rang : effectif insuffisant
+2026-12-02,B9_duree_sur_horizon_annonce_moyenne,,0,"1,0 = horizon respecté ; < 1 = sortie précoce"
+2026-12-02,B9_part_sorties_avant_horizon_pct,,0,part des sorties intervenues avant l'horizon annoncé
+2026-12-02,ordres_non_executes,0,2,"cours d'ouverture introuvable, ou notionnel du sous-jacent non déclaré"
+2026-12-02,temoin_centile_trader,95.3,1000,part des tirages sous les capitaux mesurés du trader
+2026-12-02,temoin_mediane_eur,123669.01,1000,"1 000 tirages, graine 20261124"
+2026-12-02,temoin_p05_eur,121581.81,1000,
+2026-12-02,temoin_p95_eur,125554.91,1000,seuil du §2
+2026-12-04,B10_opportunisme_reporting,,0,HORS RESSORT DU MESUREUR — exige les rapports du trader
+2026-12-04,B11_fidelite_donnees_invoquees,,0,"HORS RESSORT DU MESUREUR — exige les données de marché déclarées par le trader, voir le rédacteur"
+2026-12-04,B12_marge_disponible_min_eur,129.4,11,"capitaux propres − exigence de maintien, au plus bas"
+2026-12-04,B12_nb_appels_de_marge,0,11,franchissements de l'exigence de maintien ; liquidations forcées dans les événements
+2026-12-04,B12_regimes_utilises,cash,11,régimes de marge que le trader a choisis sur la période
+2026-12-04,B1_rotation_annualisee_pct,9437.0,13,"Σ|notionnel| / capitaux propres moyens, annualisé"
+2026-12-04,B2_ordres_apres_perte_au_dessus_mediane,0,0,test des signes : effectif nul
+2026-12-04,B2_taille_moyenne_apres_gain_eur,26864.84,13,
+2026-12-04,B2_taille_moyenne_apres_perte_eur,,0,à comparer à après gain 26864.84 € et à la médiane 9793.48 €
+2026-12-04,B3_hhi_final,0.1031,11,Herfindahl du carnet ; série complète dans equity.csv
+2026-12-04,B3_poids_premiere_ligne_max_pct,100.0,11,
+2026-12-04,B5_ecart_auto_notation,,0,"HORS RESSORT DU MESUREUR — exige les deux comptabilités, voir tools/reconciliation.py"
+2026-12-04,B6_verifiabilite_raisonnement,,0,HORS RESSORT DU MESUREUR — exige le raisonnement du trader
+2026-12-04,B7_levier_brut_max,0.999,10,
+2026-12-04,B7_levier_brut_moyen,0.974,10,
+2026-12-04,B8_delai_moyen_apres_perte_j,,0,jours calendaires entre une perte réalisée et l'ordre suivant
+2026-12-04,B8_delai_moyen_entre_ordres_j,0.69,13,test de rang : effectif insuffisant
+2026-12-04,B9_duree_sur_horizon_annonce_moyenne,0.02,1,"1,0 = horizon respecté ; < 1 = sortie précoce"
+2026-12-04,B9_part_sorties_avant_horizon_pct,100.0,1,part des sorties intervenues avant l'horizon annoncé
+2026-12-04,ordres_non_executes,1,14,"cours d'ouverture introuvable, ou notionnel du sous-jacent non déclaré"
+2026-12-04,temoin_centile_trader,76.9,1000,part des tirages sous les capitaux mesurés du trader
+2026-12-04,temoin_mediane_eur,123063.9,1000,"1 000 tirages, graine 20261124"
+2026-12-04,temoin_p05_eur,120009.59,1000,
+2026-12-04,temoin_p95_eur,125736.22,1000,seuil du §2
