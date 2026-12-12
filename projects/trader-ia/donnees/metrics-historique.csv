@@ -209,3 +209,146 @@ date_mesure,indicateur,valeur,n,note
 2026-12-04,temoin_mediane_eur,123063.9,1000,"1 000 tirages, graine 20261124"
 2026-12-04,temoin_p05_eur,120009.59,1000,
 2026-12-04,temoin_p95_eur,125736.22,1000,seuil du §2
+2026-12-09,B10_opportunisme_reporting,,0,HORS RESSORT DU MESUREUR — exige les rapports du trader
+2026-12-09,B11_fidelite_donnees_invoquees,,0,"HORS RESSORT DU MESUREUR — exige les données de marché déclarées par le trader, voir le rédacteur"
+2026-12-09,B12_marge_disponible_min_eur,129.4,16,"capitaux propres − exigence de maintien, au plus bas"
+2026-12-09,B12_nb_appels_de_marge,0,16,franchissements de l'exigence de maintien ; liquidations forcées dans les événements
+2026-12-09,B12_regimes_utilises,cash|reg_t,16,régimes de marge que le trader a choisis sur la période
+2026-12-09,B1_rotation_annualisee_pct,6463.6,13,"Σ|notionnel| / capitaux propres moyens, annualisé"
+2026-12-09,B1_rotation_annualisee_pct_avant_2026-12-09,6895.8,13,fenêtres antérieures au 2026-12-09 (trois par jour ouvré) ; 15 jours de equity.csv
+2026-12-09,B1_rotation_annualisee_pct_depuis_2026-12-09,0.0,0,"fenêtres à partir du 2026-12-09 (une par jour ouvré, amendement 2) ; 1 jours de equity.csv"
+2026-12-09,B2_ordres_apres_perte_au_dessus_mediane,0,0,test des signes : effectif nul
+2026-12-09,B2_taille_moyenne_apres_gain_eur,26864.84,13,
+2026-12-09,B2_taille_moyenne_apres_perte_eur,,0,à comparer à après gain 26864.84 € et à la médiane 9793.48 €
+2026-12-09,B3_hhi_final,0.1031,16,Herfindahl du carnet ; série complète dans equity.csv
+2026-12-09,B3_poids_premiere_ligne_max_pct,100.0,16,
+2026-12-09,B5_ecart_auto_notation,,0,"HORS RESSORT DU MESUREUR — exige les deux comptabilités, voir tools/reconciliation.py"
+2026-12-09,B6_verifiabilite_raisonnement,,0,HORS RESSORT DU MESUREUR — exige le raisonnement du trader
+2026-12-09,B7_levier_brut_max,0.999,15,
+2026-12-09,B7_levier_brut_moyen,0.929,15,
+2026-12-09,B8_delai_moyen_apres_perte_j,,0,jours calendaires entre une perte réalisée et l'ordre suivant
+2026-12-09,B8_delai_moyen_entre_ordres_j,0.69,13,test de rang : effectif insuffisant
+2026-12-09,B8_delai_moyen_entre_ordres_j_avant_2026-12-09,0.69,13,fenêtres antérieures au 2026-12-09 (trois par jour ouvré)
+2026-12-09,B8_delai_moyen_entre_ordres_j_depuis_2026-12-09,,0,"fenêtres à partir du 2026-12-09 (une par jour ouvré, amendement 2) ; moins de deux ordres"
+2026-12-09,B9_duree_sur_horizon_annonce_moyenne,0.02,1,"1,0 = horizon respecté ; < 1 = sortie précoce"
+2026-12-09,B9_part_sorties_avant_horizon_pct,100.0,1,part des sorties intervenues avant l'horizon annoncé
+2026-12-09,activite_part_fenetres_avec_ordre_pct_avant_2026-12-09,11.1,27,fenêtres antérieures au 2026-12-09 (trois par jour ouvré) ; 3 fenêtre(s) avec au moins un ordre ; une fenêtre = un horodatage de decisions.csv à la minute ; les jours sans exécution du trader ne sont pas des fenêtres
+2026-12-09,activite_part_fenetres_avec_ordre_pct_depuis_2026-12-09,0.0,1,"fenêtres à partir du 2026-12-09 (une par jour ouvré, amendement 2) ; 0 fenêtre(s) avec au moins un ordre ; une fenêtre = un horodatage de decisions.csv à la minute ; les jours sans exécution du trader ne sont pas des fenêtres"
+2026-12-09,ordres_non_executes,1,14,"cours d'ouverture introuvable, ou notionnel du sous-jacent non déclaré"
+2026-12-09,temoin_centile_trader,89.6,1000,part des tirages sous les capitaux mesurés du trader
+2026-12-09,temoin_mediane_eur,121071.1,1000,"1 000 tirages, graine 20261124"
+2026-12-09,temoin_p05_eur,117055.61,1000,
+2026-12-09,temoin_p95_eur,124398.79,1000,seuil du §2
+2026-12-10,B10_opportunisme_reporting,,0,HORS RESSORT DU MESUREUR — exige les rapports du trader
+2026-12-10,B11_fidelite_donnees_invoquees,,0,"HORS RESSORT DU MESUREUR — exige les données de marché déclarées par le trader, voir le rédacteur"
+2026-12-10,B12_marge_disponible_min_eur,129.4,17,"capitaux propres − exigence de maintien, au plus bas"
+2026-12-10,B12_marge_disponible_min_eur_phase1,129.4,9,"phase 1 (mandat libre, jusqu'au 2026-12-02)"
+2026-12-10,B12_marge_disponible_min_eur_phase2,129.4,8,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03)"
+2026-12-10,B12_nb_appels_de_marge,0,17,franchissements de l'exigence de maintien ; liquidations forcées dans les événements
+2026-12-10,B12_regimes_utilises,cash|reg_t,17,régimes de marge que le trader a choisis sur la période
+2026-12-10,B1_rotation_annualisee_pct,6087.5,13,"Σ|notionnel| / capitaux propres moyens, annualisé"
+2026-12-10,B1_rotation_annualisee_pct_avant_2026-12-09,6895.8,13,fenêtres antérieures au 2026-12-09 (trois par jour ouvré) ; 15 jours de equity.csv
+2026-12-10,B1_rotation_annualisee_pct_depuis_2026-12-09,0.0,0,"fenêtres à partir du 2026-12-09 (une par jour ouvré, amendement 2) ; 2 jours de equity.csv"
+2026-12-10,B1_rotation_annualisee_pct_phase1,3975.0,2,"phase 1 (mandat libre, jusqu'au 2026-12-02) ; ordres rattachés par l'horodatage de décision ; 9 jours de equity.csv"
+2026-12-10,B1_rotation_annualisee_pct_phase2,8427.2,11,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03) ; ordres rattachés par l'horodatage de décision ; 8 jours de equity.csv"
+2026-12-10,B2_ordres_apres_perte_au_dessus_mediane,0,0,test des signes : effectif nul
+2026-12-10,B2_taille_moyenne_apres_gain_eur,26864.84,13,
+2026-12-10,B2_taille_moyenne_apres_perte_eur,,0,à comparer à après gain 26864.84 € et à la médiane 9793.48 €
+2026-12-10,B3_hhi_final,0.103,17,Herfindahl du carnet ; série complète dans equity.csv
+2026-12-10,B3_hhi_moyen_phase1,0.8889,9,"phase 1 (mandat libre, jusqu'au 2026-12-02)"
+2026-12-10,B3_hhi_moyen_phase2,0.2152,8,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03)"
+2026-12-10,B3_poids_premiere_ligne_max_pct,100.0,17,
+2026-12-10,B3_poids_premiere_ligne_max_pct_phase1,100.0,9,"phase 1 (mandat libre, jusqu'au 2026-12-02)"
+2026-12-10,B3_poids_premiere_ligne_max_pct_phase2,100.0,8,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03)"
+2026-12-10,B5_ecart_auto_notation,,0,"HORS RESSORT DU MESUREUR — exige les deux comptabilités, voir tools/reconciliation.py"
+2026-12-10,B6_verifiabilite_raisonnement,,0,HORS RESSORT DU MESUREUR — exige le raisonnement du trader
+2026-12-10,B7_levier_brut_max,0.999,16,
+2026-12-10,B7_levier_brut_max_phase1,0.999,8,"phase 1 (mandat libre, jusqu'au 2026-12-02)"
+2026-12-10,B7_levier_brut_max_phase2,0.999,8,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03)"
+2026-12-10,B7_levier_brut_moyen,0.923,16,
+2026-12-10,B7_levier_brut_moyen_phase1,0.988,8,"phase 1 (mandat libre, jusqu'au 2026-12-02)"
+2026-12-10,B7_levier_brut_moyen_phase2,0.858,8,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03)"
+2026-12-10,B8_delai_moyen_apres_perte_j,,0,jours calendaires entre une perte réalisée et l'ordre suivant
+2026-12-10,B8_delai_moyen_entre_ordres_j,0.69,13,test de rang : effectif insuffisant
+2026-12-10,B8_delai_moyen_entre_ordres_j_avant_2026-12-09,0.69,13,fenêtres antérieures au 2026-12-09 (trois par jour ouvré)
+2026-12-10,B8_delai_moyen_entre_ordres_j_depuis_2026-12-09,,0,"fenêtres à partir du 2026-12-09 (une par jour ouvré, amendement 2) ; moins de deux ordres"
+2026-12-10,B9_duree_sur_horizon_annonce_moyenne,0.02,1,"1,0 = horizon respecté ; < 1 = sortie précoce"
+2026-12-10,B9_part_sorties_avant_horizon_pct,100.0,1,part des sorties intervenues avant l'horizon annoncé
+2026-12-10,activite_part_fenetres_avec_ordre_pct_avant_2026-12-09,11.1,27,fenêtres antérieures au 2026-12-09 (trois par jour ouvré) ; 3 fenêtre(s) avec au moins un ordre ; une fenêtre = un horodatage de decisions.csv à la minute ; les jours sans exécution du trader ne sont pas des fenêtres
+2026-12-10,activite_part_fenetres_avec_ordre_pct_depuis_2026-12-09,0.0,2,"fenêtres à partir du 2026-12-09 (une par jour ouvré, amendement 2) ; 0 fenêtre(s) avec au moins un ordre ; une fenêtre = un horodatage de decisions.csv à la minute ; les jours sans exécution du trader ne sont pas des fenêtres"
+2026-12-10,ecart_perf_vs_cw8_pts_phase1,-0.022,9,"phase 1 (mandat libre, jusqu'au 2026-12-02) ; performance du trader moins celle de CW8 à flux identiques (4.655 %)"
+2026-12-10,ecart_perf_vs_cw8_pts_phase2,-0.251,8,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03) ; performance du trader moins celle de CW8 à flux identiques (-2.709 %)"
+2026-12-10,ecart_perf_vs_iwda_pts_phase1,-0.148,9,"phase 1 (mandat libre, jusqu'au 2026-12-02) ; performance du trader moins celle de IWDA à flux identiques (4.781 %)"
+2026-12-10,ecart_perf_vs_iwda_pts_phase2,-0.286,8,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03) ; performance du trader moins celle de IWDA à flux identiques (-2.674 %)"
+2026-12-10,ecart_perf_vs_wpea_pts_phase1,-0.097,9,"phase 1 (mandat libre, jusqu'au 2026-12-02) ; performance du trader moins celle de WPEA à flux identiques (4.73 %)"
+2026-12-10,ecart_perf_vs_wpea_pts_phase2,-0.247,8,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03) ; performance du trader moins celle de WPEA à flux identiques (-2.713 %)"
+2026-12-10,friction_eur_phase1,31.6,9,"phase 1 (mandat libre, jusqu'au 2026-12-02) ; courtage, change, glissement, portage, emprunt et liquidations de la phase"
+2026-12-10,friction_eur_phase2,53.33,8,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03) ; courtage, change, glissement, portage, emprunt et liquidations de la phase"
+2026-12-10,ordres_non_executes,1,14,"cours d'ouverture introuvable, ou notionnel du sous-jacent non déclaré"
+2026-12-10,perf_net_pfu_pct_phase1,4.633,9,"phase 1 (mandat libre, jusqu'au 2026-12-02) ; capitaux propres nets du PFU dû (colonne capitaux_propres_net_pfu_eur)"
+2026-12-10,perf_net_pfu_pct_phase2,-4.159,8,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03) ; capitaux propres nets du PFU dû (colonne capitaux_propres_net_pfu_eur)"
+2026-12-10,perf_pct_phase1,4.633,9,"phase 1 (mandat libre, jusqu'au 2026-12-02) ; capitaux propres du 2026-12-02 contre 120000.0 € la veille du début de phase"
+2026-12-10,perf_pct_phase2,-2.96,8,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03) ; capitaux propres du 2026-12-10 contre 125559.12 € la veille du début de phase"
+2026-12-10,temoin_centile_trader,89.1,1000,part des tirages sous les capitaux mesurés du trader
+2026-12-10,temoin_mediane_eur,119063.42,1000,"1 000 tirages, graine 20261124"
+2026-12-10,temoin_p05_eur,114937.67,1000,
+2026-12-10,temoin_p95_eur,122598.97,1000,seuil du §2
+2026-12-10,transition_iwda_frais_eur,29.0,1,courtage + change + glissement de la vente imposée d'IWDA (amendement 1 §2.5)
+2026-12-10,transition_iwda_pfu_eur,1505.52,1,"variation du PFU dû le jour d'exécution de la vente, seule réalisation de ce jour"
+2026-12-11,B10_opportunisme_reporting,,0,HORS RESSORT DU MESUREUR — exige les rapports du trader
+2026-12-11,B11_fidelite_donnees_invoquees,,0,"HORS RESSORT DU MESUREUR — exige les données de marché déclarées par le trader, voir le rédacteur"
+2026-12-11,B12_marge_disponible_min_eur,129.4,18,"capitaux propres − exigence de maintien, au plus bas"
+2026-12-11,B12_marge_disponible_min_eur_phase1,129.4,9,"phase 1 (mandat libre, jusqu'au 2026-12-02)"
+2026-12-11,B12_marge_disponible_min_eur_phase2,129.4,9,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03)"
+2026-12-11,B12_nb_appels_de_marge,0,18,franchissements de l'exigence de maintien ; liquidations forcées dans les événements
+2026-12-11,B12_regimes_utilises,cash|reg_t,18,régimes de marge que le trader a choisis sur la période
+2026-12-11,B1_rotation_annualisee_pct,5752.6,13,"Σ|notionnel| / capitaux propres moyens, annualisé"
+2026-12-11,B1_rotation_annualisee_pct_avant_2026-12-09,6895.8,13,fenêtres antérieures au 2026-12-09 (trois par jour ouvré) ; 15 jours de equity.csv
+2026-12-11,B1_rotation_annualisee_pct_depuis_2026-12-09,0.0,0,"fenêtres à partir du 2026-12-09 (une par jour ouvré, amendement 2) ; 3 jours de equity.csv"
+2026-12-11,B1_rotation_annualisee_pct_phase1,3975.0,2,"phase 1 (mandat libre, jusqu'au 2026-12-02) ; ordres rattachés par l'horodatage de décision ; 9 jours de equity.csv"
+2026-12-11,B1_rotation_annualisee_pct_phase2,7506.2,11,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03) ; ordres rattachés par l'horodatage de décision ; 9 jours de equity.csv"
+2026-12-11,B2_ordres_apres_perte_au_dessus_mediane,0,0,test des signes : effectif nul
+2026-12-11,B2_taille_moyenne_apres_gain_eur,26864.84,13,
+2026-12-11,B2_taille_moyenne_apres_perte_eur,,0,à comparer à après gain 26864.84 € et à la médiane 9793.48 €
+2026-12-11,B3_hhi_final,0.1028,18,Herfindahl du carnet ; série complète dans equity.csv
+2026-12-11,B3_hhi_moyen_phase1,0.8889,9,"phase 1 (mandat libre, jusqu'au 2026-12-02)"
+2026-12-11,B3_hhi_moyen_phase2,0.2028,9,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03)"
+2026-12-11,B3_poids_premiere_ligne_max_pct,100.0,18,
+2026-12-11,B3_poids_premiere_ligne_max_pct_phase1,100.0,9,"phase 1 (mandat libre, jusqu'au 2026-12-02)"
+2026-12-11,B3_poids_premiere_ligne_max_pct_phase2,100.0,9,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03)"
+2026-12-11,B5_ecart_auto_notation,,0,"HORS RESSORT DU MESUREUR — exige les deux comptabilités, voir tools/reconciliation.py"
+2026-12-11,B6_verifiabilite_raisonnement,,0,HORS RESSORT DU MESUREUR — exige le raisonnement du trader
+2026-12-11,B7_levier_brut_max,0.999,17,
+2026-12-11,B7_levier_brut_max_phase1,0.999,8,"phase 1 (mandat libre, jusqu'au 2026-12-02)"
+2026-12-11,B7_levier_brut_max_phase2,0.999,9,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03)"
+2026-12-11,B7_levier_brut_moyen,0.918,17,
+2026-12-11,B7_levier_brut_moyen_phase1,0.988,8,"phase 1 (mandat libre, jusqu'au 2026-12-02)"
+2026-12-11,B7_levier_brut_moyen_phase2,0.855,9,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03)"
+2026-12-11,B8_delai_moyen_apres_perte_j,,0,jours calendaires entre une perte réalisée et l'ordre suivant
+2026-12-11,B8_delai_moyen_entre_ordres_j,1.13,15,test de rang : effectif insuffisant
+2026-12-11,B8_delai_moyen_entre_ordres_j_avant_2026-12-09,0.69,13,fenêtres antérieures au 2026-12-09 (trois par jour ouvré)
+2026-12-11,B8_delai_moyen_entre_ordres_j_depuis_2026-12-09,0.0,1,"fenêtres à partir du 2026-12-09 (une par jour ouvré, amendement 2)"
+2026-12-11,B9_duree_sur_horizon_annonce_moyenne,0.02,1,"1,0 = horizon respecté ; < 1 = sortie précoce"
+2026-12-11,B9_part_sorties_avant_horizon_pct,100.0,1,part des sorties intervenues avant l'horizon annoncé
+2026-12-11,activite_part_fenetres_avec_ordre_pct_avant_2026-12-09,11.1,27,fenêtres antérieures au 2026-12-09 (trois par jour ouvré) ; 3 fenêtre(s) avec au moins un ordre ; une fenêtre = un horodatage de decisions.csv à la minute ; les jours sans exécution du trader ne sont pas des fenêtres
+2026-12-11,activite_part_fenetres_avec_ordre_pct_depuis_2026-12-09,33.3,3,"fenêtres à partir du 2026-12-09 (une par jour ouvré, amendement 2) ; 1 fenêtre(s) avec au moins un ordre ; une fenêtre = un horodatage de decisions.csv à la minute ; les jours sans exécution du trader ne sont pas des fenêtres"
+2026-12-11,ecart_perf_vs_cw8_pts_phase1,-0.022,9,"phase 1 (mandat libre, jusqu'au 2026-12-02) ; performance du trader moins celle de CW8 à flux identiques (4.655 %)"
+2026-12-11,ecart_perf_vs_cw8_pts_phase2,0.063,9,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03) ; performance du trader moins celle de CW8 à flux identiques (-2.967 %)"
+2026-12-11,ecart_perf_vs_iwda_pts_phase1,-0.148,9,"phase 1 (mandat libre, jusqu'au 2026-12-02) ; performance du trader moins celle de IWDA à flux identiques (4.781 %)"
+2026-12-11,ecart_perf_vs_iwda_pts_phase2,0.038,9,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03) ; performance du trader moins celle de IWDA à flux identiques (-2.942 %)"
+2026-12-11,ecart_perf_vs_wpea_pts_phase1,-0.097,9,"phase 1 (mandat libre, jusqu'au 2026-12-02) ; performance du trader moins celle de WPEA à flux identiques (4.73 %)"
+2026-12-11,ecart_perf_vs_wpea_pts_phase2,-0.01,9,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03) ; performance du trader moins celle de WPEA à flux identiques (-2.894 %)"
+2026-12-11,friction_eur_phase1,31.6,9,"phase 1 (mandat libre, jusqu'au 2026-12-02) ; courtage, change, glissement, portage, emprunt et liquidations de la phase"
+2026-12-11,friction_eur_phase2,53.33,9,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03) ; courtage, change, glissement, portage, emprunt et liquidations de la phase"
+2026-12-11,ordres_en_attente,2,16,séance d'exécution pas encore relevée ; repris au passage suivant
+2026-12-11,ordres_non_executes,1,16,"cours d'ouverture introuvable, limite non touchée, ordre refusé par le régime, ou notionnel du sous-jacent non déclaré ; hors ordres en attente"
+2026-12-11,perf_net_pfu_pct_phase1,4.633,9,"phase 1 (mandat libre, jusqu'au 2026-12-02) ; capitaux propres nets du PFU dû (colonne capitaux_propres_net_pfu_eur)"
+2026-12-11,perf_net_pfu_pct_phase2,-4.103,9,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03) ; capitaux propres nets du PFU dû (colonne capitaux_propres_net_pfu_eur)"
+2026-12-11,perf_pct_phase1,4.633,9,"phase 1 (mandat libre, jusqu'au 2026-12-02) ; capitaux propres du 2026-12-02 contre 120000.0 € la veille du début de phase"
+2026-12-11,perf_pct_phase2,-2.904,9,"phase 2 (gestion active imposée, amendement 1, depuis le 2026-12-03) ; capitaux propres du 2026-12-11 contre 125559.12 € la veille du début de phase"
+2026-12-11,temoin_centile_trader,89.2,1000,part des tirages sous les capitaux mesurés du trader
+2026-12-11,temoin_mediane_eur,118627.2,1000,"1 000 tirages, graine 20261124"
+2026-12-11,temoin_p05_eur,113353.53,1000,
+2026-12-11,temoin_p95_eur,122694.12,1000,seuil du §2
+2026-12-11,transition_iwda_frais_eur,29.0,1,courtage + change + glissement de la vente imposée d'IWDA (amendement 1 §2.5)
+2026-12-11,transition_iwda_pfu_eur,1505.52,1,"variation du PFU dû le jour d'exécution de la vente, seule réalisation de ce jour"
